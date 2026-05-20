@@ -42,6 +42,10 @@ streamlit run app.py
 - Training time: ~1 hour
 - Classes: RoadDamages, SpeedBump, UnsurfacedRoad, HMV, LMV, Pedestrian
 
+  ## Model Weights
+Download trained model (best.pt) from Google Drive:
+https://drive.google.com/file/d/120oXG-dkQOlJGFz18cgEwPyk3FPQjrAY/view?usp=sharing
+
 ## 🏥 Emergency Database
 - 12 Hospitals across Pakistan
 - 7 Rescue Stations (1122, Edhi, Chhipa)
