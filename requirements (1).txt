@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+folium
+streamlit
+streamlit-folium
+geopy
+pandas
+matplotlib
+pillow
+numpy
+gradio
